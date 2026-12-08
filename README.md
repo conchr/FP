@@ -6,14 +6,16 @@
 
 | # | Έργο | Είδος | Σύνδεσμος |
 |---|------|-------|-----------|
-| 01 | Έκθεση για τον Αχιλλέα | Έκθεση | <https://conchr.github.io/Achilles-Interactive/> |
+| 01 | Έκθεση για τον Αχιλλέα *(προβεβλημένο)* | Έκθεση | <https://conchr.github.io/Achilles-Interactive/> |
 | 02 | Καραμίχος – Ειρεσιώνη | Παρουσίαση | <https://conchr.github.io/Karamichos-Eiresioni/> |
 | 03 | Η Ιστορία των Νομισμάτων της Θεσσαλίας | Παρουσίαση | <https://conchr.github.io/Coins-of-Thessaly/> |
 | 04 | Στη Σκιά της Εξουσίας | Παρουσίαση | <https://conchr.github.io/The-Shadow-of-Power/> |
-| 05 | Ο Θησαυρός της Φθίας | Παιχνίδι | <https://conchr.github.io/Fhthia-Treasure/> |
-| 06 | Το Μυστικό Όπλο του Ηφαίστου | Παιχνίδι | <https://conchr.github.io/Hephaestus_Secret_Weapon/> |
-| 07 | Φάρσαλα – Πεύμα – Σκοτούσσα: Νομίσματα | Παρουσίαση | <https://conchr.github.io/Coins-Presentation/> |
-| 08 | 197 π.Χ. — Κυνός Κεφαλαί | Παιχνίδι | <https://conchr.github.io/197-kynos-battle-game/> |
+| 05 | Το Μυστικό Όπλο του Ηφαίστου | Παιχνίδι | <https://conchr.github.io/Hephaestus_Secret_Weapon/> |
+| 06 | Φάρσαλα – Πεύμα – Σκοτούσσα: Νομίσματα | Παρουσίαση | <https://conchr.github.io/Coins-Presentation/> |
+| 07 | 197 π.Χ. — Κυνός Κεφαλαί | Έκθεση | <https://conchr.github.io/197-kynos-battle-game/> |
+
+> Σημείωση: το «Ο Θησαυρός της Φθίας» (κυνήγι θησαυρού, `Fhthia-Treasure`) **δεν** έχει δική του κάρτα —
+> περιλαμβάνεται στην «Έκθεση για τον Αχιλλέα» (#01), μαζί με την εικαστική έκθεση και τη διαδραστική παρουσίαση.
 
 ## Δομή
 

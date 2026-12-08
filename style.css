@@ -392,3 +392,38 @@ body {
   .card { border: 1px solid CanvasText; }
   .kind { border-color: CanvasText; }
 }
+
+/* ---------- Προβεβλημένη κάρτα (01 — Έκθεση για τον Αχιλλέα) ----------
+   Με 7 κάρτες, η πρώτη πιάνει δύο στήλες ώστε το πλέγμα να μένει
+   πάντα γεμάτο: 1 μεγάλη + 3 × 2 (tablet) και 1 μεγάλη + 2 / 1 × 4 (desktop). */
+
+.card--featured {
+  border-color: rgba(201, 168, 106, .34);
+  background:
+    radial-gradient(520px 240px at 88% -10%, rgba(201, 168, 106, .16), transparent 68%),
+    linear-gradient(158deg, rgba(255, 255, 255, .07) 0%, rgba(255, 255, 255, .02) 55%, rgba(255, 255, 255, .004) 100%),
+    var(--panel);
+}
+
+@media (min-width: 36rem) {
+  .card--featured {
+    grid-column: span 2;
+    min-height: 0;
+    padding: 1.5rem 1.6rem 1.7rem;
+    justify-content: center;
+  }
+  .card--featured::after { left: 1.6rem; }
+  .card--featured:hover::after,
+  .card--featured:focus-visible::after { width: calc(100% - 3.2rem); }
+  .card--featured .title { font-size: 1.32rem; }
+  .card--featured .desc { max-width: 34rem; }
+}
+
+@media (min-width: 62rem) {
+  .card--featured { padding: 1.6rem 1.7rem 1.8rem; }
+  .card--featured::after { left: 1.7rem; }
+  .card--featured:hover::after,
+  .card--featured:focus-visible::after { width: calc(100% - 3.4rem); }
+  .card--featured .title { font-size: 1.62rem; }
+  .card--featured .desc { font-size: .9rem; max-width: 32rem; }
+}
