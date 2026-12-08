@@ -427,3 +427,31 @@ body {
   .card--featured .title { font-size: 1.62rem; }
   .card--featured .desc { font-size: .9rem; max-width: 32rem; }
 }
+
+/* ---------- Ετικέτες στην προβεβλημένη κάρτα ---------- */
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin: .3rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: .18rem .55rem;
+  border: 1px solid rgba(201, 168, 106, .22);
+  border-radius: 999px;
+  font-size: .66rem;
+  letter-spacing: .05em;
+  line-height: 1.6;
+  color: var(--muted);
+  background: rgba(201, 168, 106, .07);
+  white-space: nowrap;
+}
+
+@media (forced-colors: active) {
+  .tags li { border-color: CanvasText; }
+}
+
