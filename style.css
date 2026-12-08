@@ -148,7 +148,7 @@ body {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(17.5rem, 1fr));
+  grid-template-columns: 1fr;
   gap: clamp(.85rem, 1.6vw, 1.15rem);
   margin-top: clamp(1.6rem, 3vw, 2.4rem);
 }
@@ -348,7 +348,22 @@ body {
 
 /* ---------- Μικρές οθόνες ---------- */
 
-@media (max-width: 34rem) {
+@media (min-width: 36rem) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* 8 κάρτες σε 4 στήλες → 4 × 2 πλήρεις σειρές */
+@media (min-width: 62rem) {
+  .grid { grid-template-columns: repeat(4, 1fr); }
+  .card { min-height: 0; padding: 1.2rem 1.15rem 1.5rem; }
+  .card::after { left: 1.15rem; }
+  .card:hover::after,
+  .card:focus-visible::after { width: calc(100% - 2.3rem); }
+  .title { font-size: 1.06rem; padding-right: 1.3rem; }
+  .desc { font-size: .825rem; padding-right: 0; }
+}
+
+@media (max-width: 35.99rem) {
   .wrap { padding-top: 2rem; }
   .card { min-height: 0; padding: 1.15rem 1.15rem 1.5rem; }
   .card::after { left: 1.15rem; }
